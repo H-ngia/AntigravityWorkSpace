@@ -1,0 +1,27 @@
+name: humanities
+display_name: Humanities & Arts
+description: Profile for history, literature, philosophy, and cultural studies.
+formula_handling: none
+citation_conventions:
+  - MLA
+  - Chicago
+  - Turabian
+common_legitimate_overlaps:
+  - primary source block quotations
+  - archival and bibliographic references
+domain_sources:
+  - Crossref
+  - OpenAlex
+document_types:
+  - monograph
+  - essay
+  - journal_article
+recommended_matching_methods:
+  - exact_match
+  - ngram
+  - fuzzy_match
+  - semantic_match
+common_terminology:
+  - historiography
+  - primary source
+  - hermeneutics

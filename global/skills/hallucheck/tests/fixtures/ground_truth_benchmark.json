@@ -1,0 +1,187 @@
+{
+  "dataset_name": "HalluCheck v2.0.0 Ground-Truth Research Integrity Benchmark",
+  "categories_covered": [
+    "genuine_reference",
+    "fabricated_reference",
+    "doi_mismatch",
+    "metadata_mismatch",
+    "correct_citation",
+    "incorrect_citation",
+    "unsupported_claim",
+    "contradicted_claim",
+    "incorrect_equation",
+    "incorrect_numerical_result",
+    "misrepresented_abstract",
+    "overclaiming",
+    "unverifiable_claim"
+  ],
+  "reference_cases": [
+    {
+      "id": "GT-REF-01",
+      "category": "genuine_reference",
+      "raw_text": "[1] Lovibond, O. (2023). \"Numerical analysis of propellers for electric boats using computational fluid dynamics modelling.\" Energy Convers. Manag. X. DOI: 10.1016/j.ecmx.2023.100349",
+      "mock_resolved": {
+        "doi_resolves": true,
+        "tier_reached": 5,
+        "resolved_metadata": {
+          "source": "Crossref+OpenAlex",
+          "doi": "10.1016/j.ecmx.2023.100349",
+          "title": "Numerical analysis of propellers for electric boats using computational fluid dynamics modelling",
+          "authors": ["Lovibond, Oliver"],
+          "year": "2023",
+          "journal": "Energy Conversion and Management: X",
+          "abstract": "Numerical CFD analysis of electric boat propellers predicts open-water thrust K_T and torque K_Q.",
+          "url": "https://doi.org/10.1016/j.ecmx.2023.100349"
+        }
+      },
+      "expected_v2_status": "VERIFIED_MATCH",
+      "expected_faulty": false
+    },
+    {
+      "id": "GT-REF-02",
+      "category": "fabricated_reference",
+      "raw_text": "[2] Ghost, X. (2026). \"Perpetual zero-drag magnetic marine drive.\" Journal of Imaginary Hydrodynamics. DOI: 10.9999/fake.propcon.999",
+      "mock_resolved": {
+        "doi_resolves": false,
+        "tier_reached": 1,
+        "resolved_metadata": null
+      },
+      "expected_v2_status": "FABRICATED_REFERENCE",
+      "expected_faulty": true
+    },
+    {
+      "id": "GT-REF-03",
+      "category": "doi_mismatch",
+      "raw_text": "[3] Author, A. (2023). \"Wageningen B-series propeller optimization.\" Ocean Engineering. DOI: 10.1038/s41586-020-2649-2",
+      "mock_resolved": {
+        "doi_resolves": true,
+        "tier_reached": 2,
+        "resolved_metadata": {
+          "source": "Crossref",
+          "doi": "10.1038/s41586-020-2649-2",
+          "title": "Array programming with NumPy",
+          "authors": ["Harris, Charles R."],
+          "year": "2020",
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/s41586-020-2649-2"
+        }
+      },
+      "expected_v2_status": "DOI_MISMATCH",
+      "expected_faulty": true
+    },
+    {
+      "id": "GT-REF-04",
+      "category": "metadata_mismatch",
+      "raw_text": "[4] Harris, C. (2015). \"Array programming with NumPy.\" Nature. DOI: 10.1038/s41586-020-2649-2",
+      "mock_resolved": {
+        "doi_resolves": true,
+        "tier_reached": 2,
+        "resolved_metadata": {
+          "source": "Crossref",
+          "doi": "10.1038/s41586-020-2649-2",
+          "title": "Array programming with NumPy",
+          "authors": ["Harris, Charles R."],
+          "year": "2020",
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/s41586-020-2649-2"
+        }
+      },
+      "expected_v2_status": "VERIFIED_PARTIAL_MATCH",
+      "expected_faulty": true
+    },
+    {
+      "id": "GT-REF-05",
+      "category": "unverifiable_reference",
+      "raw_text": "[5] Private Technical Report (2019). \"Internal Naval Tank Trials.\" Shipyard Bulletin. DOI: 10.1234/paywall.99",
+      "mock_resolved": null,
+      "expected_v2_status": "UNVERIFIABLE",
+      "expected_faulty": false
+    }
+  ],
+  "citation_cases": [
+    {
+      "id": "GT-CIT-01",
+      "category": "correct_citation",
+      "claim_text": "CFD analysis models open-water thrust and torque for electric boat propellers [1].",
+      "claim_type": "methodological_claim",
+      "expected_support": "DIRECT_SUPPORT",
+      "has_evidence": true
+    },
+    {
+      "id": "GT-CIT-02",
+      "category": "incorrect_citation",
+      "claim_text": "Marine hull corrosion inhibitors reduce biofouling by 90% [2].",
+      "claim_type": "quantitative_claim",
+      "expected_support": "UNSUPPORTED",
+      "has_evidence": true
+    },
+    {
+      "id": "GT-CIT-03",
+      "category": "contradicted_claim",
+      "claim_text": "Increasing blade skew increases cavitation tip vortex noise significantly [3].",
+      "claim_type": "causal_claim",
+      "expected_support": "CONTRADICTED",
+      "has_evidence": true
+    },
+    {
+      "id": "GT-CIT-04",
+      "category": "misrepresented_abstract",
+      "claim_text": "Sea trial experimental measurements confirm that wake cavitation was eliminated as a proven fact [4].",
+      "claim_type": "experimental_result",
+      "expected_support": "MISREPRESENTED",
+      "has_evidence": true
+    },
+    {
+      "id": "GT-CIT-05",
+      "category": "unverifiable_claim",
+      "claim_text": "Open-water resistance coefficients were measured in the confidential basin test [5].",
+      "claim_type": "experimental_result",
+      "expected_support": "UNVERIFIABLE",
+      "has_evidence": false
+    }
+  ],
+  "text_audit_cases": [
+    {
+      "id": "GT-TXT-01",
+      "category": "incorrect_equation",
+      "text": "# 1. Formulation\nThe thrust coefficient is defined as K_T = T / (rho * n * D^3).",
+      "expected_claim_type": "mathematical_claim",
+      "expected_faulty": true
+    },
+    {
+      "id": "GT-TXT-02",
+      "category": "incorrect_numerical_result",
+      "text": "# 2. Results\nAt J = 0.60, the propeller yielded K_T = 0.200, K_Q = 0.030, and eta_0 = 0.850.",
+      "expected_claim_type": "quantitative_claim",
+      "expected_faulty": true
+    },
+    {
+      "id": "GT-TXT-03",
+      "category": "unsupported_claim",
+      "text": "# 3. Discussion\nTip rake modification therefore proves that efficiency improves by exactly 34.8291%.",
+      "expected_claim_type": "causal_claim",
+      "expected_faulty": true
+    },
+    {
+      "id": "GT-TXT-04",
+      "category": "overclaiming",
+      "text": "# 4. Conclusion\nThe proposed BEMT solver is universally optimal for all marine propellers under every operating condition.",
+      "expected_claim_type": "conclusion",
+      "expected_faulty": true
+    },
+    {
+      "id": "GT-TXT-05",
+      "category": "clean_mathematical_claim",
+      "text": "# 1. Formulation\nThe thrust coefficient is defined as K_T = T / (rho * n^2 * D^4).",
+      "expected_claim_type": "mathematical_claim",
+      "expected_faulty": false
+    },
+    {
+      "id": "GT-TXT-06",
+      "category": "clean_quantitative_claim",
+      "text": "# 2. Results\nAt J = 0.60, the propeller yielded K_T = 0.200, K_Q = 0.030, and eta_0 = 0.637.",
+      "expected_claim_type": "quantitative_claim",
+      "expected_faulty": false
+    }
+  ]
+}

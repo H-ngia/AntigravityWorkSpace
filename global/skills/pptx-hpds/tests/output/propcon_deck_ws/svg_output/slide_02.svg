@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="vi-VN" font-family="Segoe UI" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content">
+  <rect id="bg_canvas" x="0" y="0" width="1280" height="720" fill="#F4F8FC" data-pptx-role="background"/>
+  <g id="decoration_frame" data-pptx-role="decoration" data-pptx-bounds="44 38 1192 74">
+    <rect x="44" y="38" width="12" height="58" fill="#E05A2B"/>
+    <line x1="44" y1="112" x2="1236" y2="112" stroke="#D2E0EE" stroke-width="2"/>
+  </g>
+  <g id="header_group" data-pptx-bounds="72 44 1140 112">
+    <text x="72" y="76" font-size="23" font-weight="bold" fill="#0A2E5C">PROPCON Design-to-CFD Pipeline</text>
+    <text x="72" y="148" font-size="16" fill="#1E4E8C">Coupled BEMT, CAD NURBS lofting, and Fluent Meshing.</text>
+  </g>
+  <g id="main_content_group" data-pptx-bounds="44 176 1192 472">
+    <rect x="44" y="176" width="1192" height="472" rx="8" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1.5"/>
+    <rect x="72" y="224" width="200" height="64" rx="6" fill="#0A2E5C" stroke="#E05A2B" stroke-width="1.5"/>
+    <text x="172" y="262" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF">BEMT Solver</text>
+    <rect x="300" y="224" width="200" height="64" rx="6" fill="#F4F8FC" stroke="#E05A2B" stroke-width="1.5"/>
+    <text x="400" y="262" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F2537">Geometry Loft</text>
+    <rect x="528" y="224" width="200" height="64" rx="6" fill="#F4F8FC" stroke="#E05A2B" stroke-width="1.5"/>
+    <text x="628" y="262" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F2537">STEP Solid</text>
+    <rect x="756" y="224" width="200" height="64" rx="6" fill="#F4F8FC" stroke="#E05A2B" stroke-width="1.5"/>
+    <text x="856" y="262" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F2537">Fluent Mesh</text>
+    <rect x="984" y="224" width="200" height="64" rx="6" fill="#F4F8FC" stroke="#E05A2B" stroke-width="1.5"/>
+    <text x="1084" y="262" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F2537">RANS CFD</text>
+  </g>
+  <g id="footer_group" data-pptx-bounds="72 674 1140 28">
+    <text x="72" y="694" font-size="10" fill="#4A6572">HPDS Archetype: technical_diagram_split | Slide 2</text>
+  </g>
+</svg>

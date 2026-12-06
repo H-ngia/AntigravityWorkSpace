@@ -1,0 +1,31 @@
+name: GLOBAL
+display_name: Global Academic (Default)
+description: Domain-agnostic academic integrity profile for multi-disciplinary manuscripts.
+formula_handling: preserve_and_exclude_standard_definitions
+citation_conventions:
+  - APA
+  - IEEE
+  - Vancouver
+  - Chicago
+  - BibTeX
+common_legitimate_overlaps:
+  - standard methodological transitions
+  - universal mathematical definitions
+  - properly quoted and cited passages
+domain_sources:
+  - Crossref
+  - OpenAlex
+  - Semantic Scholar
+  - arXiv
+document_types:
+  - journal_article
+  - conference_paper
+  - thesis
+  - technical_report
+recommended_matching_methods:
+  - exact_match
+  - ngram
+  - winnowing
+  - fuzzy_match
+  - semantic_match
+common_terminology: []

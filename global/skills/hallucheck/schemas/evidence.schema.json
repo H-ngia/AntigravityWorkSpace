@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://propcon.local/schemas/hallucheck/evidence.schema.json",
+  "title": "HalluCheck Evidence Record Schema",
+  "description": "Schema for retrieved source evidence grounded to an exact source location.",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "claim_id",
+    "reference_id",
+    "source_url",
+    "doi",
+    "source_title",
+    "source_author",
+    "source_publication_date",
+    "source_access_date",
+    "evidence_text",
+    "page_or_section",
+    "element_location",
+    "evidence_level",
+    "retrieval_method",
+    "verification_status"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^EVD-[0-9]{3,}$"
+    },
+    "claim_id": {
+      "type": "string",
+      "pattern": "^CLM-[0-9]{3,}$"
+    },
+    "reference_id": {
+      "type": ["string", "null"]
+    },
+    "source_url": {
+      "type": ["string", "null"]
+    },
+    "doi": {
+      "type": ["string", "null"]
+    },
+    "source_title": {
+      "type": ["string", "null"]
+    },
+    "source_author": {
+      "type": ["string", "null"]
+    },
+    "source_publication_date": {
+      "type": ["string", "null"]
+    },
+    "source_access_date": {
+      "type": "string"
+    },
+    "evidence_text": {
+      "type": "string"
+    },
+    "page_or_section": {
+      "type": "string"
+    },
+    "element_location": {
+      "type": "string"
+    },
+    "evidence_level": {
+      "type": "string",
+      "enum": ["full_text", "abstract_only", "metadata_only", "none"]
+    },
+    "retrieval_method": {
+      "type": "string"
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "DIRECT_SUPPORT",
+        "PARTIAL_SUPPORT",
+        "INDIRECT_SUPPORT",
+        "CONTEXT_MISMATCH",
+        "MISREPRESENTED",
+        "CONTRADICTED",
+        "UNSUPPORTED",
+        "UNVERIFIABLE"
+      ]
+    }
+  }
+}

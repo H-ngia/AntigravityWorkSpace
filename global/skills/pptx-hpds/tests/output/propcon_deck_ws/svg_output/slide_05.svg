@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="vi-VN" font-family="Segoe UI" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content">
+  <rect id="bg_canvas" x="0" y="0" width="1280" height="720" fill="#F4F8FC" data-pptx-role="background"/>
+  <g id="decoration_frame" data-pptx-role="decoration" data-pptx-bounds="44 38 1192 74">
+    <rect x="44" y="38" width="12" height="58" fill="#E05A2B"/>
+    <line x1="44" y1="112" x2="1236" y2="112" stroke="#D2E0EE" stroke-width="2"/>
+  </g>
+  <g id="header_group" data-pptx-bounds="72 44 1140 112">
+    <text x="72" y="76" font-size="23" font-weight="bold" fill="#0A2E5C">BEMT vs CFD Performance &amp; Mesh Metrics</text>
+    <text x="72" y="148" font-size="16" fill="#1E4E8C">3.08% thrust delta between 2D BEMT and 3D GPU CFD.</text>
+  </g>
+  <g id="slide-05-chart" data-pptx-replace-with="chart" data-pptx-bounds="56 178 636 456" data-pptx-fallback-sha256="7291e1fdedf7e251dbe56b047b870b30f7555728b12f803fb995b3f8dcf209f1">
+    <metadata type="application/json">{"name":"slide-05-chart","type":"column","grouping":"clustered","x":56,"y":178,"width":636,"height":456,"plot_area":{"x":120,"y":234,"width":548,"height":348},"categories":["150 RPM","225 RPM","300 RPM"],"series":[{"name":"BEMT T (kN)","values":[10.4,23.3,41.2]},{"name":"CFD T (kN)","values":[10.7,24.0,42.1]}],"show_legend":true,"legend_position":"top","axes":{"category":{"kind":"text","position":"bottom","visible":true,"label_position":"next_to","major_gridlines":false,"tick_marks":"none"},"value":{"kind":"value","position":"left","visible":true,"label_position":"next_to","minimum":0,"maximum":60,"major_unit":20,"major_gridlines":true,"tick_marks":"none","cross_between":"between"}},"style":{"colors":["#0A2E5C","#E05A2B"],"font_family":"Segoe UI","axis_font_size":13,"legend_font_size":13,"text_color":"#0F2537","axis_color":"#4A6572","grid_color":"#D2E0EE","chart_area_fill":"#FFFFFF","plot_area_fill":"none"}}</metadata>
+    <g id="slide-05-chart-chartArea">
+      <!-- chart-plot-area: object=slide-05-chart | 120,234,668,582 -->
+      <rect x="56" y="178" width="636" height="456" fill="#FFFFFF"/>
+      <rect x="120" y="198" width="14" height="14" fill="#0A2E5C"/>
+      <text x="140" y="210" font-size="13" fill="#0F2537">BEMT T (kN)</text>
+      <rect x="263" y="198" width="14" height="14" fill="#E05A2B"/>
+      <text x="283" y="210" font-size="13" fill="#0F2537">CFD T (kN)</text>
+      <line id="slide-05-chart-grid-0" x1="120" y1="582.0" x2="668" y2="582.0" stroke="#D2E0EE" stroke-width="1"/>
+      <text x="112" y="586.55" font-size="13" text-anchor="end" fill="#0F2537">0</text>
+      <line id="slide-05-chart-grid-1" x1="120" y1="466.0" x2="668" y2="466.0" stroke="#D2E0EE" stroke-width="1"/>
+      <text x="112" y="470.55" font-size="13" text-anchor="end" fill="#0F2537">20</text>
+      <line id="slide-05-chart-grid-2" x1="120" y1="350.0" x2="668" y2="350.0" stroke="#D2E0EE" stroke-width="1"/>
+      <text x="112" y="354.55" font-size="13" text-anchor="end" fill="#0F2537">40</text>
+      <line id="slide-05-chart-grid-3" x1="120" y1="234.0" x2="668" y2="234.0" stroke="#D2E0EE" stroke-width="1"/>
+      <text x="112" y="238.55" font-size="13" text-anchor="end" fill="#0F2537">60</text>
+      <line id="slide-05-chart-axis-y" x1="120" y1="234" x2="120" y2="582" stroke="#4A6572" stroke-width="1.5"/>
+      <line id="slide-05-chart-axis-x" x1="120" y1="582" x2="668" y2="582" stroke="#4A6572" stroke-width="1.5"/>
+      <rect x="154.71" y="521.68" width="54.63" height="60.32" fill="#0A2E5C"/>
+      <rect x="213.33" y="519.94" width="54.63" height="62.06" fill="#E05A2B"/>
+      <text x="211.33" y="606" font-size="13" text-anchor="middle" fill="#0F2537">150 RPM</text>
+      <rect x="337.37" y="446.86" width="54.63" height="135.14" fill="#0A2E5C"/>
+      <rect x="396.0" y="442.8" width="54.63" height="139.2" fill="#E05A2B"/>
+      <text x="394.0" y="606" font-size="13" text-anchor="middle" fill="#0F2537">225 RPM</text>
+      <rect x="520.04" y="343.04" width="54.63" height="238.96" fill="#0A2E5C"/>
+      <rect x="578.67" y="337.82" width="54.63" height="244.18" fill="#E05A2B"/>
+      <text x="576.67" y="606" font-size="13" text-anchor="middle" fill="#0F2537">300 RPM</text>
+    </g>
+  </g>
+  <g id="slide-05-table" data-pptx-replace-with="table" data-pptx-bounds="716 178 508 300" data-pptx-fallback-sha256="11ab6782cd2efeb4e4da20fb04b90256f719f8dd5b25352146f3354cee62d537">
+    <metadata type="application/json">{"schema":"ppt-master.semantic-table.v2","x":716,"y":178,"width":508,"height":300,"name":"slide-05-table","header_rows":1,"strict_grid":true,"columns":[{"text":"Metric","align":"ctr","bold":true},{"text":"Measured","align":"ctr","bold":true},{"text":"Status","align":"ctr","bold":true}],"rows":[[{"text":"y+","align":"l"},{"text":"0.94","align":"l"},{"text":"OK","align":"l"}],[{"text":"Max Skewness","align":"l"},{"text":"0.78","align":"l"},{"text":"OK","align":"l"}],[{"text":"Solids","align":"l"},{"text":"1","align":"l"},{"text":"Watertight","align":"l"}]],"column_widths":[1.0,1.0,1.0],"row_heights":[1.0,1.0,1.0,1.0],"style":{"font_family":"Segoe UI","font_size":13,"header_fill":"#0A2E5C","header_text":"#FFFFFF","body_fill":"#FFFFFF","body_text":"#0F2537","band_row":false,"valign":"middle","border_color":"#D2E0EE","border_width":1}}</metadata>
+    <rect x="716" y="178" width="508" height="75.0" fill="#0A2E5C" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="800.67" y="220.05" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Metric</text>
+    <line x1="885.33" y1="178" x2="885.33" y2="253.0" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="970.0" y="220.05" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Measured</text>
+    <line x1="1054.67" y1="178" x2="1054.67" y2="253.0" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="1139.33" y="220.05" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Status</text>
+    <rect x="716.0" y="253.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="726.0" y="295.05" font-size="13" text-anchor="start" fill="#0F2537">y+</text>
+    <rect x="885.33" y="253.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="895.33" y="295.05" font-size="13" text-anchor="start" fill="#0F2537">0.94</text>
+    <rect x="1054.67" y="253.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="1064.67" y="295.05" font-size="13" text-anchor="start" fill="#0F2537">OK</text>
+    <rect x="716.0" y="328.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="726.0" y="370.05" font-size="13" text-anchor="start" fill="#0F2537">Max Skewness</text>
+    <rect x="885.33" y="328.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="895.33" y="370.05" font-size="13" text-anchor="start" fill="#0F2537">0.78</text>
+    <rect x="1054.67" y="328.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="1064.67" y="370.05" font-size="13" text-anchor="start" fill="#0F2537">OK</text>
+    <rect x="716.0" y="403.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="726.0" y="445.05" font-size="13" text-anchor="start" fill="#0F2537">Solids</text>
+    <rect x="885.33" y="403.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="895.33" y="445.05" font-size="13" text-anchor="start" fill="#0F2537">1</text>
+    <rect x="1054.67" y="403.0" width="169.33" height="75.0" fill="#FFFFFF" stroke="#D2E0EE" stroke-width="1"/>
+    <text x="1064.67" y="445.05" font-size="13" text-anchor="start" fill="#0F2537">Watertight</text>
+  </g>
+  <g id="footer_group" data-pptx-bounds="72 674 1140 28">
+    <text x="72" y="694" font-size="10" fill="#4A6572">HPDS Archetype: large_chart_spotlight | Slide 5</text>
+  </g>
+</svg>

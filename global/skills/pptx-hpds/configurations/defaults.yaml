@@ -1,0 +1,8 @@
+hpds:
+  version: "1.0.0"
+  slide_width_inches: 13.333
+  slide_height_inches: 7.5
+  ppt_master_skill_dir: "C:\\Users\\PC\\.gemini\\config\\skills\\ppt-master"
+  default_language: "vi"
+  allow_three_option_suggest: true
+  mandatory_design_alignment: true

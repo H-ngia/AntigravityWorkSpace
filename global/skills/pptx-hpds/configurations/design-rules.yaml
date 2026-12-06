@@ -1,0 +1,17 @@
+rules:
+  alignment:
+    require_phase_a_to_f_approved: true
+    require_explicit_consistency_mode: true
+    allowed_consistency_modes: ["Strict", "Adaptive", "Creative", "Custom"]
+  layout_diversity:
+    max_consecutive_same_archetype: 1
+    max_three_card_ratio: 0.25
+    min_unique_archetypes_for_5_plus_slides: 4
+  typography:
+    min_body_pt: 10.0
+    min_caption_pt: 8.5
+  native_editability:
+    forbid_full_slide_single_raster: true
+    max_single_picture_coverage_without_text: 0.85
+    min_text_shapes_per_slide: 1
+    require_editable_texture_group_or_shapes: true

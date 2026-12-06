@@ -1,0 +1,28 @@
+name: social_science
+display_name: Social Sciences & Economics
+description: Profile for economics, sociology, psychology, education, and policy research.
+formula_handling: exclude_standard_econometric_models
+citation_conventions:
+  - APA
+  - Chicago
+  - Harvard
+common_legitimate_overlaps:
+  - Likert scale and survey instrument descriptions
+  - OLS / ANOVA / regression model specifications
+domain_sources:
+  - Crossref
+  - OpenAlex
+  - Semantic Scholar
+document_types:
+  - journal_article
+  - working_paper
+  - thesis
+recommended_matching_methods:
+  - exact_match
+  - ngram
+  - fuzzy_match
+  - semantic_match
+common_terminology:
+  - Cronbach's alpha
+  - p-value
+  - regression analysis

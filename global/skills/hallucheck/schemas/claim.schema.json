@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://propcon.local/schemas/hallucheck/claim.schema.json",
+  "title": "HalluCheck Claim Schema",
+  "description": "Schema for an atomic scientifically meaningful claim in the Claim Registry.",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "document_location",
+    "claim_text",
+    "claim_type",
+    "citations",
+    "verification_status"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string",
+      "pattern": "^CLM-[0-9]{3,}$"
+    },
+    "document_location": {
+      "type": "object",
+      "required": ["section", "paragraph"],
+      "properties": {
+        "section": { "type": "string" },
+        "paragraph": { "type": "integer", "minimum": 1 },
+        "sentence": { "type": "integer", "minimum": 1 },
+        "page": { "type": ["integer", "null"] }
+      }
+    },
+    "claim_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claim_type": {
+      "type": "string",
+      "enum": [
+        "definition",
+        "scientific_fact",
+        "historical_claim",
+        "methodological_claim",
+        "quantitative_claim",
+        "comparative_claim",
+        "causal_claim",
+        "mathematical_claim",
+        "experimental_result",
+        "simulation_result",
+        "engineering_recommendation",
+        "interpretation",
+        "conclusion"
+      ]
+    },
+    "citations": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "PENDING",
+        "VERIFIED",
+        "PARTIALLY_VERIFIED",
+        "UNSUPPORTED",
+        "CONTRADICTED",
+        "FABRICATED",
+        "UNVERIFIABLE",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "category": { "type": "string" },
+    "location": { "type": "string" },
+    "raw_text": { "type": "string" },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,204 @@
+language: vi
+analysis:
+  topic: Marine Propeller CFD
+  presentation_type: engineering_report
+  domain: marine
+  purpose: Inform and align technical/executive stakeholders
+  audience: Technical & decision-making audience
+  technical_complexity: high
+  communication_objective: Inform and align technical/executive stakeholders; deliver
+    verified evidence tailored to Technical & decision-making audience
+  desired_tone: authoritative_precise
+  visual_density: balanced
+  presentation_format: 16:9 widescreen interactive
+  available_materials: []
+  suggested_slide_count: 6
+visual_bundle:
+  style:
+    id: technical_blueprint
+    name: Technical CAD/CFD Blueprint
+    family: C_technology_engineering
+    palette_id: engineering_blueprint_light
+    typography_id: technical_mono_sans
+    texture_id: blueprint_grid
+    grid_system: Engineering CAD Title-Block + Precision Grid
+    visual_rules:
+    - Fine editable vector grid lines with corner registration crosshairs
+    - Dedicated bounding zones for equations, CAD renders, mesh metrics, and callouts
+    preferred_archetypes:
+    - cover_hero
+    - technical_diagram_split
+    - equation_and_derivation
+    - cad_illustration_callouts
+    - image_technical_annotation
+    - engineering_data_table
+    chart_guidelines: Scientific grid axes, dimensionless markers (J, Kt, 10Kq, eta0),
+      error bars
+    decoration_rules: Grouped editable vector blueprint grid and CAD corner title-block
+  palette:
+    name: Engineering Blueprint Light
+    background: '#F4F8FC'
+    surface: '#FFFFFF'
+    primary: '#0A2E5C'
+    secondary: '#1E4E8C'
+    accent: '#E05A2B'
+    text_primary: '#0F2537'
+    text_muted: '#4A6572'
+    grid_line: '#D2E0EE'
+    chart_series:
+    - '#0A2E5C'
+    - '#E05A2B'
+    - '#008080'
+    - '#2563EB'
+    - '#B45309'
+    - '#475569'
+  typography:
+    name: Engineering CAD & Telemetry
+    heading_font: Segoe UI
+    body_font: Segoe UI
+    mono_font: Consolas
+    math_font: Cambria Math
+    sizes_pt:
+      hero: 34
+      h1: 23
+      h2: 16
+      body: 13
+      caption: 11
+      footnote: 10
+  texture:
+    description: Grouped editable CAD grid hairlines + corner registration crosshairs
+    editable_mode: grouped_native_shapes
+    elements:
+    - kind: grid_lines
+      spacing_in: 1.0
+      stroke_pt: 0.5
+      color_role: grid_line
+    - kind: corner_crosshairs
+      size_in: 0.25
+      stroke_pt: 1.25
+      color_role: accent
+    - kind: border_frame
+      margin_in: 0.28
+      stroke_pt: 1.0
+      color_role: primary
+alignment:
+  phase_a_to_f_approved: true
+  consistency_mode: Adaptive
+slides:
+- role: cover
+  title: PROPCON 2.5 — Marine Propeller CFD Validation
+  main_message: Marine Engineering & Propeller CFD Pack (PROPCON-ready) | 20 kN Case
+  bullets:
+  - D = 1.6 m | V_inf = 2.0 m/s | 225 RPM
+  archetype: cover_hero
+  archetype_meta:
+    category: Introduction & Storytelling
+    zones:
+    - hero_title
+    - subtitle
+    - metadata_badge
+    - visual_anchor
+    max_cards: 0
+  consistency_mode: Adaptive
+- role: diagram
+  title: PROPCON Design-to-CFD Pipeline
+  main_message: Coupled BEMT, CAD NURBS lofting, and Fluent Meshing.
+  diagram_nodes:
+  - BEMT Solver
+  - Geometry Loft
+  - STEP Solid
+  - Fluent Mesh
+  - RANS CFD
+  archetype: technical_diagram_split
+  archetype_meta:
+    category: Technical Explanation
+    zones:
+    - left_vector_diagram
+    - right_bullet_explanation
+    max_cards: 2
+  consistency_mode: Adaptive
+- role: equation
+  title: BEMT & Performance Equations
+  main_message: Baseline analytical estimation prior to 3D RANS.
+  equation: J = Va/(nD) | KT = T/(rho*n^2*D^4) | 10KQ = 10*Q/(rho*n^2*D^5) | eta0
+    = (J/(2*pi))*(KT/KQ)
+  bullets:
+  - y1 calculated for target y+ = 1.0
+  - Blade root bending & safety factor checked
+  archetype: equation_and_derivation
+  archetype_meta:
+    category: Technical Explanation
+    zones:
+    - equation_box
+    - variable_definition_table
+    - physical_assumptions
+    max_cards: 2
+  consistency_mode: Adaptive
+- role: cfd
+  title: Static Pressure Contour (Independent Raster + Vector Callouts)
+  main_message: Suction peak near leading edge remains within cavitation limits.
+  image_path: C:\Users\PC\.gemini\config\skills\pptx-hpds\tests\output\sample_cfd_contour.png
+  bullets:
+  - Independent movable raster asset
+  - Editable blueprint grid texture group
+  archetype: image_technical_annotation
+  archetype_meta:
+    category: Technical Explanation
+    zones:
+    - primary_cfd_or_photo_asset
+    - bottom_or_side_technical_key
+    max_cards: 1
+  consistency_mode: Adaptive
+- role: chart
+  title: BEMT vs CFD Performance & Mesh Metrics
+  main_message: 3.08% thrust delta between 2D BEMT and 3D GPU CFD.
+  chart:
+    categories:
+    - 150 RPM
+    - 225 RPM
+    - 300 RPM
+    series:
+      BEMT T (kN):
+      - 10.4
+      - 23.3
+      - 41.2
+      CFD T (kN):
+      - 10.7
+      - 24.0
+      - 42.1
+  table:
+    rows:
+    - - Metric
+      - Measured
+      - Status
+    - - y+
+      - '0.94'
+      - OK
+    - - Max Skewness
+      - '0.78'
+      - OK
+    - - Solids
+      - '1'
+      - Watertight
+  archetype: large_chart_spotlight
+  archetype_meta:
+    category: Data Visualization
+    zones:
+    - native_editable_chart
+    - key_takeaway_sidebar
+    max_cards: 1
+  consistency_mode: Adaptive
+- role: recommendations
+  title: Engineering Recommendations
+  main_message: Adopt Adaptive Boost Meshing for 20 kN validation.
+  bullets:
+  - Maintain EAR >= 0.60
+  - Verify STEP solid_count == 1 prior to meshing
+  archetype: actionable_recommendations
+  archetype_meta:
+    category: Conclusion
+    zones:
+    - prioritized_actions_table
+    - next_milestone_callout
+    max_cards: 1
+  consistency_mode: Adaptive

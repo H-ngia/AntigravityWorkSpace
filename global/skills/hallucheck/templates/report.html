@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HalluCheck Audit Report - {{AUDIT_ID}}</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --header: #800000;
+      --critical: #dc2626;
+      --high: #ea580c;
+      --medium: #d97706;
+      --low: #2563eb;
+      --info: #475569;
+      --verified: #15803d;
+    }
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 24px;
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .banner {
+      background: var(--header);
+      color: #ffffff;
+      padding: 24px 28px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+    }
+    .banner h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.6rem;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.92rem;
+      opacity: 0.95;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+    h2 {
+      color: var(--header);
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 6px;
+      margin-top: 0;
+      font-size: 1.2rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    th {
+      background: var(--header);
+      color: #ffffff;
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 600;
+    }
+    td {
+      border-bottom: 1px solid #e2e8f0;
+      padding: 9px 12px;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .badge-CRITICAL, .badge-FABRICATED, .badge-CONTRADICTED { background: var(--critical); }
+    .badge-HIGH, .badge-MISREPRESENTED, .badge-UNSUPPORTED { background: var(--high); }
+    .badge-MEDIUM, .badge-PARTIALLY_VERIFIED, .badge-PARTIALLY_SUPPORTED { background: var(--medium); }
+    .badge-LOW { background: var(--low); }
+    .badge-INFO, .badge-UNVERIFIABLE, .badge-NOT_APPLICABLE { background: var(--info); }
+    .badge-VERIFIED, .badge-FULLY_SUPPORTED, .badge-PASS_VERIFIED { background: var(--verified); }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .kpi {
+      background: #f1f5f9;
+      border-radius: 6px;
+      padding: 12px 14px;
+      border-left: 4px solid var(--header);
+    }
+    .kpi .label { font-size: 0.8rem; color: var(--muted); }
+    .kpi .value { font-size: 1.35rem; font-weight: 700; margin-top: 4px; }
+    .disclaimer {
+      background: #fffbeb;
+      border-left: 4px solid #d97706;
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      margin-top: 12px;
+    }
+    code {
+      background: #f1f5f9;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.86em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="banner">
+      <h1>/hallucheck — Academic Hallucination &amp; Reference Verification Audit</h1>
+      <div class="meta-row">
+        <span><strong>Audit ID:</strong> {{AUDIT_ID}}</span>
+        <span><strong>Timestamp:</strong> {{TIMESTAMP}}</span>
+        <span><strong>Schema:</strong> v{{SCHEMA_VERSION}}</span>
+        <span><strong>Final Status:</strong> {{FINAL_STATUS}}</span>
+      </div>
+    </div>
+    {{BODY_SECTIONS}}
+  </div>
+</body>
+</html>

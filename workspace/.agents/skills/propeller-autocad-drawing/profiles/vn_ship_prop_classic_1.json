@@ -1,0 +1,142 @@
+{
+  "profile_name": "VN_SHIP_PROP_CLASSIC_1",
+  "description": "Classical Vietnamese Marine Propeller Engineering Drawing Standard (Derived from cv01-Model reference and TCVN/Shipbuilding conventions)",
+  "standard": "TCVN / Vietnam Shipbuilding Convention",
+  "units": "millimeters",
+  "insunits_code": 4,
+  "sheet": {
+    "size": "A2",
+    "width_mm": 594.0,
+    "height_mm": 420.0,
+    "orientation": "landscape",
+    "margins": {
+      "left_mm": 20.0,
+      "top_mm": 10.0,
+      "right_mm": 10.0,
+      "bottom_mm": 10.0
+    },
+    "border_lineweight_mm": 0.70
+  },
+  "scale": {
+    "primary_views": "1:2.5",
+    "casting_pitch_triangle": "1:25",
+    "blade_sections": "1:2.5"
+  },
+  "projection": {
+    "method": "third_angle_compound",
+    "views_required": [
+      {
+        "name": "transverse_blade_view",
+        "description": "Hình chiếu chính / hình chiếu khai triển mặt cánh",
+        "position": "center_left",
+        "shows": ["projected_blade_outline", "expanded_blade_outline", "rotation_arrow", "radius_arcs"]
+      },
+      {
+        "name": "axial_section_view",
+        "description": "Hình chiếu cạnh / mặt cắt trục củ và góc nghiêng cánh",
+        "position": "center",
+        "shows": ["hub_contour", "taper_bore_1_10", "keyway", "rake_angle", "root_fillet", "hatch_section"]
+      },
+      {
+        "name": "blade_section_profiles",
+        "description": "Mặt cắt các tiết diện cánh r/R = 0.2 đến 0.9",
+        "position": "stacked_or_projected",
+        "shows": ["airfoil_contours", "max_thickness_line", "pitch_angle_reference"]
+      }
+    ],
+    "views_optional": [
+      {
+        "name": "plan_top_view",
+        "description": "Hình chiếu bằng",
+        "shows": ["blade_axial_projection"]
+      }
+    ]
+  },
+  "layers": [
+    {"name": "0", "color": 7, "lineweight": 25, "reserved": true},
+    {"name": "VISIBLE", "color": 7, "linetype": "CONTINUOUS", "lineweight": 50, "description": "Thấy cơ bản (0.50mm) - Alias: DAM, DAM-GOC"},
+    {"name": "HIDDEN", "color": 8, "linetype": "DASHED", "lineweight": 25, "description": "Khuất (0.25mm)"},
+    {"name": "CENTER", "color": 1, "linetype": "CENTER", "lineweight": 18, "description": "Tâm và trục (0.18mm) - Alias: SUON"},
+    {"name": "DIMENSIONS", "color": 2, "linetype": "CONTINUOUS", "lineweight": 18, "description": "Kích thước (0.18mm) - Alias: DIM, DIM-GOC"},
+    {"name": "ANNOTATIONS", "color": 3, "linetype": "CONTINUOUS", "lineweight": 25, "description": "Chữ và ghi chú (0.25mm) - Alias: TEXT, TEXT-GOC"},
+    {"name": "HATCH", "color": 1, "linetype": "CONTINUOUS", "lineweight": 13, "description": "Mặt cắt kim loại (0.13mm) - Alias: MAT CAT"},
+    {"name": "LAYOUT", "color": 8, "linetype": "CONTINUOUS", "lineweight": 18, "description": "Đường gióng và khung lưới - Alias: GIONG-KHUNG"},
+    {"name": "TITLEBLOCK", "color": 7, "linetype": "CONTINUOUS", "lineweight": 70, "description": "Khung tên và khung viền (0.70mm) - Alias: -06-TITLEBLOCK"},
+    {"name": "SECTIONS", "color": 4, "linetype": "CONTINUOUS", "lineweight": 35, "description": "Đường bao tiết diện (0.35mm)"}
+  ],
+  "typography": {
+    "font": "Arial",
+    "text_height_title": 5.0,
+    "text_height_headers": 3.5,
+    "text_height_dimensions": 2.5,
+    "text_height_notes": 2.5,
+    "text_height_table_cells": 2.2
+  },
+  "dimension_style": {
+    "name": "PROPCON_METRIC",
+    "arrow_size": 2.5,
+    "text_height": 2.5,
+    "extension_line_offset": 0.625,
+    "extension_line_extension": 1.25,
+    "decimal_places": 1,
+    "unit_format": "decimal"
+  },
+  "title_block": {
+    "type": "shipbuilding_standard",
+    "width_mm": 180.0,
+    "height_mm": 45.0,
+    "position": "bottom_right",
+    "fields": [
+      "ship_project_name",
+      "drawing_name",
+      "drawing_number",
+      "scale",
+      "material",
+      "mass_kg",
+      "designed_by",
+      "drawn_by",
+      "checked_by",
+      "approved_by",
+      "organization",
+      "date"
+    ]
+  },
+  "required_tables": [
+    {
+      "id": "principal_parameters",
+      "title": "THÔNG SỐ CHỦ YẾU",
+      "position": "mid_right",
+      "parameters": [
+        "Ltk", "Bk", "D_boong", "d_chim", "Engine", "Ne", "v_tau",
+        "D", "H_D", "H", "Z", "theta_AE_A0", "chieu_quay", "n_may", "n_cv", "i_truyen", "khoi_luong"
+      ]
+    },
+    {
+      "id": "blade_section_offsets",
+      "title": "BẢNG TRỊ SỐ TIẾT DIỆN CÁNH",
+      "position": "top_right",
+      "stations": [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+      "columns": ["r_R", "r_mm", "e_max", "chord_b", "offsets_to_TE", "offsets_to_LE"]
+    },
+    {
+      "id": "casting_pitch_triangle",
+      "title": "TAM GIÁC ĐÚC",
+      "scale": "1:25",
+      "position": "lower_right_above_notes",
+      "reference_radius_formula": "Rm = 1.089 * R"
+    }
+  ],
+  "required_annotations": [
+    {"target": "shaft_bore", "type": "taper_callout", "text": "@1:10 (Độ côn 1:10)"},
+    {"target": "rotation_arrow", "type": "rotation_note", "text": "Chiều quay phải (hoặc Chiều quay trái)"},
+    {"target": "root_fillet", "type": "radius_callout", "text": "R0 = (0.03 - 0.04) D"},
+    {"target": "surface_roughness", "type": "finish_symbol", "symbol": "V7", "iso_equivalent": "Ra 1.6"}
+  ],
+  "standard_technical_notes": [
+    "1. Gia công lỗ côn củ chân vịt theo độ côn 1:10 phù hợp với trục chân vịt thực tế (thử bột màu tiếp xúc >= 75%).",
+    "2. Rãnh then gia công theo tiêu chuẩn; góc lượn rãnh then r = 0.5 - 1.0 mm.",
+    "3. Bề mặt cánh (mặt hút và mặt đẩy) đánh bóng đạt độ nhẵn V7 (Ra 1.6 um); mép dẫn và mép thoát vê tròn đều theo thiết kế.",
+    "4. Chân vịt sau khi gia công xong phải được cân bằng tĩnh/động theo ISO 484 Class II.",
+    "5. Vật liệu đúc: Hợp kim đồng Cu3 (hoặc Cu1)."
+  ]
+}

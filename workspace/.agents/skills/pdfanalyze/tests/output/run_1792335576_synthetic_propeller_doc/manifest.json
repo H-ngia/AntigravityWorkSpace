@@ -1,0 +1,36 @@
+{
+  "run_id": "run_1792335576_synthetic_propeller_doc",
+  "source_pdf": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\fixtures\\synthetic_propeller_doc.pdf",
+  "file_name": "synthetic_propeller_doc.pdf",
+  "sha256": "6d484f3781bb8faee8147247645da8c08e5db04497147dc7b836c6a0364008b0",
+  "start_time": 1792335576.46558,
+  "duration_seconds": 2.56,
+  "engine_versions": {
+    "PyMuPDF": "1.28.2",
+    "PDFPlumber-TableEngine": "0.11.10",
+    "RapidOCR-NeuralEngine": "1.2.3"
+  },
+  "summary_stats": {
+    "mode": "standard",
+    "total_pages": 5,
+    "total_blocks": 39,
+    "total_tables": 1,
+    "total_images": 1,
+    "total_equations": 4,
+    "quality_status": "PASS",
+    "retries_performed": 0,
+    "passed_checks": 12,
+    "warning_checks": 0,
+    "failed_checks": 0
+  },
+  "total_elements": 45,
+  "total_unresolved_issues": 0,
+  "artifact_directories": {
+    "run_dir": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\run_1792335576_synthetic_propeller_doc",
+    "images": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\run_1792335576_synthetic_propeller_doc\\images",
+    "tables": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\run_1792335576_synthetic_propeller_doc\\tables",
+    "equations": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\run_1792335576_synthetic_propeller_doc\\equations",
+    "page_renders": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\run_1792335576_synthetic_propeller_doc\\page_renders",
+    "comparisons": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\run_1792335576_synthetic_propeller_doc\\comparisons"
+  }
+}

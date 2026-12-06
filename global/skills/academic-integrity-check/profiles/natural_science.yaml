@@ -1,0 +1,29 @@
+name: natural_science
+display_name: Natural Sciences (Physics, Chemistry, Earth)
+description: Profile for physics, chemistry, materials science, and environmental science.
+formula_handling: exclude_standard_equations_and_units
+citation_conventions:
+  - AIP
+  - ACS
+  - Nature
+common_legitimate_overlaps:
+  - IUPAC nomenclature and standard synthesis protocols
+  - fundamental physical constants and laws
+domain_sources:
+  - Crossref
+  - OpenAlex
+  - arXiv
+document_types:
+  - journal_article
+  - preprint
+  - thesis
+recommended_matching_methods:
+  - exact_match
+  - ngram
+  - winnowing
+  - semantic_match
+common_terminology:
+  - Hamiltonian
+  - Gibbs free energy
+  - spectroscopy
+  - stoichiometry

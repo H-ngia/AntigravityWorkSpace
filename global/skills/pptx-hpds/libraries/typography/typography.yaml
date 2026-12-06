@@ -1,0 +1,50 @@
+typography_systems:
+  swiss_grotesk:
+    name: "Swiss Clean Grotesk"
+    heading_font: "Segoe UI"
+    body_font: "Segoe UI"
+    mono_font: "Consolas"
+    math_font: "Cambria Math"
+    sizes_pt: { hero: 40, h1: 26, h2: 18, body: 14, caption: 11, footnote: 10 }
+  clean_san_serif:
+    name: "Modern Keynote Sans"
+    heading_font: "Calibri Light"
+    body_font: "Calibri"
+    mono_font: "Consolas"
+    math_font: "Cambria Math"
+    sizes_pt: { hero: 42, h1: 28, h2: 18, body: 15, caption: 11, footnote: 10 }
+  humanist_sans:
+    name: "Humanist Readable Sans"
+    heading_font: "Segoe UI Semibold"
+    body_font: "Segoe UI"
+    mono_font: "Consolas"
+    math_font: "Cambria Math"
+    sizes_pt: { hero: 36, h1: 24, h2: 17, body: 14, caption: 11, footnote: 10 }
+  editorial_serif_sans:
+    name: "Editorial Serif + Sans Pair"
+    heading_font: "Georgia"
+    body_font: "Segoe UI"
+    mono_font: "Consolas"
+    math_font: "Cambria Math"
+    sizes_pt: { hero: 38, h1: 25, h2: 17, body: 14, caption: 11, footnote: 10 }
+  corporate_clean:
+    name: "Corporate Precision Sans"
+    heading_font: "Arial"
+    body_font: "Calibri"
+    mono_font: "Consolas"
+    math_font: "Cambria Math"
+    sizes_pt: { hero: 34, h1: 22, h2: 16, body: 13, caption: 10, footnote: 9 }
+  technical_mono_sans:
+    name: "Engineering CAD & Telemetry"
+    heading_font: "Segoe UI"
+    body_font: "Segoe UI"
+    mono_font: "Consolas"
+    math_font: "Cambria Math"
+    sizes_pt: { hero: 34, h1: 23, h2: 16, body: 13, caption: 11, footnote: 10 }
+  academic_serif_math:
+    name: "Academic Times & Cambria Math"
+    heading_font: "Times New Roman"
+    body_font: "Times New Roman"
+    mono_font: "Consolas"
+    math_font: "Cambria Math"
+    sizes_pt: { hero: 34, h1: 24, h2: 17, body: 14, caption: 11, footnote: 10 }

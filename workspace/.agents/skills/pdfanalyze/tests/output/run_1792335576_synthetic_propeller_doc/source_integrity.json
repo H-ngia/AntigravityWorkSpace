@@ -1,0 +1,22 @@
+{
+  "source_file": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\fixtures\\synthetic_propeller_doc.pdf",
+  "file_name": "synthetic_propeller_doc.pdf",
+  "file_size_bytes": 6543217,
+  "sha256": "6d484f3781bb8faee8147247645da8c08e5db04497147dc7b836c6a0364008b0",
+  "total_pages": 5,
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "immutable_verified": true,
+  "checked_at": 1792335576.7303212
+}

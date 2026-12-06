@@ -1,0 +1,32 @@
+{
+  "description": "Manifest of Antigravity Plugins and MCP Servers active on the source machine (no secrets included).",
+  "plugins": [
+    "agy-fast",
+    "agy-powertools",
+    "chemistry",
+    "cloudflare",
+    "gcalendar",
+    "gdocs",
+    "gdrive",
+    "gemini-api",
+    "genomics",
+    "google-antigravity-sdk",
+    "gsheets",
+    "gslides",
+    "mass-spectrometry",
+    "netlify",
+    "science-overview",
+    "scientific-literature",
+    "structural-biology"
+  ],
+  "mcp_servers": [
+    {
+      "name": "notebooklm",
+      "note": "Requires manual installation and Google account sign-in on the new machine."
+    },
+    {
+      "name": "ai-memory",
+      "note": "Requires manual installation/binary setup and .ai-memory.toml in workspace."
+    }
+  ]
+}

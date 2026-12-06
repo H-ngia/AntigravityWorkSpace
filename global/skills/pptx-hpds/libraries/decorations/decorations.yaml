@@ -1,0 +1,4 @@
+decorations:
+  badges: ["pill_tag", "section_index_chip", "status_flag"]
+  dividers: ["hairline_rule", "accent_vertical_bar", "double_editorial_rule"]
+  technical_markers: ["crosshair_corner", "dimension_tick", "callout_leader"]

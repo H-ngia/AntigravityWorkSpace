@@ -1,0 +1,7 @@
+[2026-10-18 21:56:54] Initialized TraceabilityStore for synthetic_propeller_doc.pdf (SHA-256: e3f8c4379618...)
+[2026-10-18 21:56:54] Starting /pdfanalyze pipeline in mode='standard'
+[2026-10-18 21:56:54] Stage 1/5: Routing and document feature classification...
+[2026-10-18 21:56:54] Saved document_classification.json
+[2026-10-18 21:56:54] Saved source_integrity.json
+[2026-10-18 21:56:54] Stage 2/5: Extracting document content...
+[2026-10-18 21:56:54] Engine registered: PyMuPDF v1.28.2

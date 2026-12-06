@@ -1,0 +1,23 @@
+# Secrets & Credentials
+.env
+.env.*
+*.key
+*.pem
+*.token
+*credentials*.json
+*secret*
+
+# Python & Node caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+
+# Logs & Temp
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

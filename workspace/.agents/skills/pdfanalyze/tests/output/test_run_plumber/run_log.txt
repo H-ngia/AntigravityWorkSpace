@@ -1,0 +1,9 @@
+[2026-10-18 21:56:52] Initialized TraceabilityStore for synthetic_propeller_doc.pdf (SHA-256: e3f8c4379618...)
+[2026-10-18 21:56:52] Engine registered: PDFPlumber-TableEngine v0.11.10
+[2026-10-18 21:56:52] PDFPlumber extracted 4 structured tables.
+[2026-10-18 21:58:08] Initialized TraceabilityStore for synthetic_propeller_doc.pdf (SHA-256: 2bb5c5ed9ee2...)
+[2026-10-18 21:58:08] Engine registered: PDFPlumber-TableEngine v0.11.10
+[2026-10-18 21:58:08] PDFPlumber extracted 3 structured tables.
+[2026-10-18 21:59:34] Initialized TraceabilityStore for synthetic_propeller_doc.pdf (SHA-256: 6d484f3781bb...)
+[2026-10-18 21:59:34] Engine registered: PDFPlumber-TableEngine v0.11.10
+[2026-10-18 21:59:34] PDFPlumber extracted 1 structured tables.

@@ -1,0 +1,22 @@
+{
+  "run_id": "test_run_traceability",
+  "source_pdf": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\fixtures\\synthetic_propeller_doc.pdf",
+  "file_name": "synthetic_propeller_doc.pdf",
+  "sha256": "6d484f3781bb8faee8147247645da8c08e5db04497147dc7b836c6a0364008b0",
+  "start_time": 1792335573.9728608,
+  "duration_seconds": 0.0,
+  "engine_versions": {},
+  "summary_stats": {
+    "test": true
+  },
+  "total_elements": 1,
+  "total_unresolved_issues": 0,
+  "artifact_directories": {
+    "run_dir": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\test_run_traceability",
+    "images": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\test_run_traceability\\images",
+    "tables": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\test_run_traceability\\tables",
+    "equations": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\test_run_traceability\\equations",
+    "page_renders": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\test_run_traceability\\page_renders",
+    "comparisons": "g:\\My Drive\\PROPCON2.5\\.agents\\skills\\pdfanalyze\\tests\\output\\test_run_traceability\\comparisons"
+  }
+}

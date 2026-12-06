@@ -1,0 +1,305 @@
+version: "1.0.0"
+families:
+  A_modern_minimalist:
+    label: "Modern & Minimalist"
+    styles:
+      - id: swiss_international
+        name: "Swiss International Typographic"
+        family: "A_modern_minimalist"
+        palette_id: swiss_red_ink
+        typography_id: swiss_grotesk
+        texture_id: swiss_asymmetric_bars
+        grid_system: "12-column asymmetric Swiss grid"
+        visual_rules:
+          - "Strong left-aligned typographic hierarchy with generous negative space (>= 30%)"
+          - "Bold hairline rules and red accent markers; avoid drop shadows"
+        preferred_archetypes: ["cover_hero", "large_typography_statement", "side_by_side_comparison", "engineering_data_table", "key_findings_synthesis"]
+        chart_guidelines: "Clean unboxed axes, direct data labels, high-contrast red/charcoal series"
+        decoration_rules: "Grouped accent rectangles and thin structural divider lines"
+      - id: apple_keynote
+        name: "Apple Keynote Clean"
+        family: "A_modern_minimalist"
+        palette_id: keynote_slate_light
+        typography_id: clean_san_serif
+        texture_id: minimal_corner_accents
+        grid_system: "Centered optical balance grid"
+        visual_rules:
+          - "One dominant focal message per slide with ultra-clean whitespace"
+          - "Soft rounded cards only when grouping metrics"
+        preferred_archetypes: ["cover_hero", "large_chart_spotlight", "full_bleed_visual_overlay", "statistical_summary_callout", "closing_qna"]
+        chart_guidelines: "Minimal gridlines, smooth curves, single hero callout annotation"
+        decoration_rules: "Subtle pill badges and corner alignment marks"
+      - id: scandinavian_minimal
+        name: "Scandinavian Minimalism"
+        family: "A_modern_minimalist"
+        palette_id: nordic_warm_stone
+        typography_id: humanist_sans
+        texture_id: minimal_corner_accents
+        grid_system: "6-column calm breathable grid"
+        visual_rules:
+          - "Warm neutral canvas with muted sage/slate accents"
+          - "Low visual noise, clear spacing rhythm"
+        preferred_archetypes: ["editorial_intro", "horizontal_timeline", "before_after_delta", "actionable_recommendations"]
+        chart_guidelines: "Muted earthy tones, subtle dashed baselines"
+        decoration_rules: "Soft borderless surface panels and thin divider strokes"
+      - id: japanese_minimal
+        name: "Japanese Minimalism (Ma)"
+        family: "A_modern_minimalist"
+        palette_id: washi_ink_indigo
+        typography_id: editorial_serif_sans
+        texture_id: editorial_serif_rules
+        grid_system: "Asymmetric Ma negative-space grid"
+        visual_rules:
+          - "Deliberate empty space framing a single visual or theorem"
+          - "Fine indigo hairline framing"
+        preferred_archetypes: ["cover_hero", "section_divider", "image_technical_annotation", "closing_qna"]
+        chart_guidelines: "Ultra-sparse ink lines, clear typographic axis labels"
+        decoration_rules: "Grouped thin indigo top/bottom rules and small seal stamp geometry"
+      - id: modern_minimalist
+        name: "Modern Minimalist Pro"
+        family: "A_modern_minimalist"
+        palette_id: monochrome_cobalt
+        typography_id: clean_san_serif
+        texture_id: swiss_asymmetric_bars
+        grid_system: "8-column modular grid"
+        visual_rules:
+          - "Crisp monochrome hierarchy with single cobalt focus color"
+        preferred_archetypes: ["cover_hero", "kpi_dashboard_grid", "staged_process_flow", "executive_summary_grid"]
+        chart_guidelines: "Highlight primary series in cobalt, secondary series in neutral gray"
+        decoration_rules: "Vertical left accent bar and crisp section index pill"
+
+  B_corporate_professional:
+    label: "Corporate & Professional"
+    styles:
+      - id: strategy_consulting
+        name: "Management Consulting Action-Title"
+        family: "B_corporate_professional"
+        palette_id: consulting_navy_gold
+        typography_id: corporate_clean
+        texture_id: editorial_serif_rules
+        grid_system: "2-zone Action-Title + Exhibit grid"
+        visual_rules:
+          - "Every slide title states the conclusion/takeaway (Action Title)"
+          - "Structured evidence exhibit occupying 70% canvas"
+        preferred_archetypes: ["cover_hero", "kpi_dashboard_grid", "comparison_matrix_table", "multi_variable_tradeoff", "executive_summary_grid"]
+        chart_guidelines: "Waterfall, clustered bar, and benchmark callouts with source footer"
+        decoration_rules: "Top action-title underline and structured exhibit header bar"
+      - id: corporate_editorial
+        name: "Corporate Editorial"
+        family: "B_corporate_professional"
+        palette_id: slate_emerald_corp
+        typography_id: editorial_serif_sans
+        texture_id: editorial_serif_rules
+        grid_system: "Editorial 3-column mixed rhythm"
+        visual_rules:
+          - "Combines serif headings with crisp sans body copy"
+        preferred_archetypes: ["editorial_intro", "side_by_side_comparison", "horizontal_timeline", "actionable_recommendations"]
+        chart_guidelines: "Refined muted palette with clear legend positioning"
+        decoration_rules: "Double hairline section rule and footer page marker"
+      - id: financial_report
+        name: "Financial & Audit Report"
+        family: "B_corporate_professional"
+        palette_id: burgundy_charcoal
+        typography_id: corporate_clean
+        texture_id: swiss_asymmetric_bars
+        grid_system: "Dense precision tabular grid"
+        visual_rules:
+          - "High legibility numeric alignment, tabular figures, highlighted delta rows"
+        preferred_archetypes: ["cover_hero", "engineering_data_table", "statistical_summary_callout", "multi_chart_comparison", "key_findings_synthesis"]
+        chart_guidelines: "Dual-axis or stacked bar with exact data value labels"
+        decoration_rules: "Structured header banner and crisp horizontal table dividers"
+      - id: executive_boardroom
+        name: "Executive Boardroom"
+        family: "B_corporate_professional"
+        palette_id: midnight_gold_exec
+        typography_id: corporate_clean
+        texture_id: minimal_corner_accents
+        grid_system: "High-impact 2-column executive layout"
+        visual_rules:
+          - "High contrast, decisive KPI callouts, concise bullet hierarchy"
+        preferred_archetypes: ["cover_hero", "section_divider", "kpi_dashboard_grid", "actionable_recommendations", "closing_qna"]
+        chart_guidelines: "Bold primary bars with target threshold dashed lines"
+        decoration_rules: "Minimal corner framing and subtle metallic accent line"
+
+  C_technology_engineering:
+    label: "Technology & Engineering"
+    styles:
+      - id: technical_blueprint
+        name: "Technical CAD/CFD Blueprint"
+        family: "C_technology_engineering"
+        palette_id: engineering_blueprint_light
+        typography_id: technical_mono_sans
+        texture_id: blueprint_grid
+        grid_system: "Engineering CAD Title-Block + Precision Grid"
+        visual_rules:
+          - "Fine editable vector grid lines with corner registration crosshairs"
+          - "Dedicated bounding zones for equations, CAD renders, mesh metrics, and callouts"
+        preferred_archetypes: ["cover_hero", "technical_diagram_split", "equation_and_derivation", "cad_illustration_callouts", "image_technical_annotation", "engineering_data_table"]
+        chart_guidelines: "Scientific grid axes, dimensionless markers (J, Kt, 10Kq, eta0), error bars"
+        decoration_rules: "Grouped editable vector blueprint grid and CAD corner title-block"
+      - id: aerospace_engineering
+        name: "Aerospace & Defense Telemetry"
+        family: "C_technology_engineering"
+        palette_id: aerospace_navy_cyan
+        typography_id: technical_mono_sans
+        texture_id: aerospace_telemetry_frame
+        grid_system: "HUD modular telemetry grid"
+        visual_rules:
+          - "Sharp geometric chamfer frames, monospace coordinate labels, quantitative KPI strips"
+        preferred_archetypes: ["cover_hero", "exploded_view_spec", "architecture_layered", "multi_chart_comparison", "methodology_pipeline"]
+        chart_guidelines: "High-contrast telemetry curves with Mach/Reynolds regime annotations"
+        decoration_rules: "Grouped vector frame brackets, tick marks, and status badges"
+      - id: scientific_editorial
+        name: "Scientific Engineering Journal"
+        family: "C_technology_engineering"
+        palette_id: marine_crimson_slate
+        typography_id: academic_serif_math
+        texture_id: editorial_serif_rules
+        grid_system: "Two-column academic figure-and-caption grid"
+        visual_rules:
+          - "Rigorous figure numbering, SI unit alignment, distinct mathematical derivation boxes"
+        preferred_archetypes: ["cover_hero", "equation_and_derivation", "image_technical_annotation", "comparison_matrix_table", "key_findings_synthesis"]
+        chart_guidelines: "Publication-grade curve plots comparing Numerical vs Experimental data"
+        decoration_rules: "Clean top crimson header rule and numbered figure caption bar"
+      - id: futuristic_tech
+        name: "Futuristic Deep Tech Showcase"
+        family: "C_technology_engineering"
+        palette_id: deep_cyber_teal
+        typography_id: clean_san_serif
+        texture_id: aerospace_telemetry_frame
+        grid_system: "Asymmetric showcase grid"
+        visual_rules:
+          - "Dark canvas option with glowing vector accent strokes (editable native shapes)"
+        preferred_archetypes: ["cover_hero", "full_bleed_visual_overlay", "architecture_layered", "large_chart_spotlight", "closing_qna"]
+        chart_guidelines: "Bright cyan/amber lines on dark slate plot area"
+        decoration_rules: "Grouped translucent vector accent panels and node connectors"
+      - id: industrial_design
+        name: "Industrial Product Engineering"
+        family: "C_technology_engineering"
+        palette_id: industrial_amber_steel
+        typography_id: technical_mono_sans
+        texture_id: swiss_asymmetric_bars
+        grid_system: "Precision specification sheet grid"
+        visual_rules:
+          - "Steel gray + safety amber contrast, clear callout leader lines"
+        preferred_archetypes: ["cover_hero", "cad_illustration_callouts", "exploded_view_spec", "before_after_delta", "engineering_data_table"]
+        chart_guidelines: "Tolerance bands, pass/fail thresholds in amber/green"
+        decoration_rules: "Technical spec stripes and part index badges"
+
+  D_creative_editorial:
+    label: "Creative & Editorial"
+    styles:
+      - id: magazine_editorial
+        name: "Editorial Magazine Feature"
+        family: "D_creative_editorial"
+        palette_id: editorial_terracotta_cream
+        typography_id: editorial_serif_sans
+        texture_id: editorial_serif_rules
+        grid_system: "Asymmetric 12-column editorial spread"
+        visual_rules:
+          - "Expressive pull quotes, crisp image framing, editorial column balance"
+        preferred_archetypes: ["cover_hero", "editorial_intro", "full_bleed_visual_overlay", "side_by_side_comparison", "closing_qna"]
+        chart_guidelines: "Clean warm-toned bars without heavy chart junk"
+        decoration_rules: "Fine editorial rules and oversized section numerals"
+      - id: experimental_typography
+        name: "Bold Typographic Statement"
+        family: "D_creative_editorial"
+        palette_id: swiss_red_ink
+        typography_id: swiss_grotesk
+        texture_id: swiss_asymmetric_bars
+        grid_system: "Scale-contrast typographic grid"
+        visual_rules:
+          - "Oversized numeric callouts paired with compact technical annotations"
+        preferred_archetypes: ["large_typography_statement", "statistical_summary_callout", "section_divider", "key_findings_synthesis"]
+        chart_guidelines: "Direct inline KPI percentages, minimal chart chrome"
+        decoration_rules: "Bold geometric blocks and hairline rules"
+      - id: contemporary_graphic
+        name: "Contemporary Geometric Graphic"
+        family: "D_creative_editorial"
+        palette_id: monochrome_cobalt
+        typography_id: clean_san_serif
+        texture_id: scientific_dot_matrix
+        grid_system: "Modular geometric grid"
+        visual_rules:
+          - "Balanced geometric native shapes framing visual focal points"
+        preferred_archetypes: ["cover_hero", "staged_process_flow", "before_after_delta", "executive_summary_grid"]
+        chart_guidelines: "High-saturation accent bar with neutral baseline"
+        decoration_rules: "Grouped geometric dot matrix and contrasting shape accents"
+      - id: cinematic_story
+        name: "Cinematic Widescreen Narrative"
+        family: "D_creative_editorial"
+        palette_id: midnight_gold_exec
+        typography_id: editorial_serif_sans
+        texture_id: minimal_corner_accents
+        grid_system: "Widescreen 16:9 letterbox visual grid"
+        visual_rules:
+          - "High-impact independent visual frames paired with concise bottom narrative bands"
+        preferred_archetypes: ["cover_hero", "full_bleed_visual_overlay", "horizontal_timeline", "closing_qna"]
+        chart_guidelines: "Clean gradient-free lines with high contrast labels"
+        decoration_rules: "Letterbox framing bars and subtle focus brackets"
+      - id: modern_infographic
+        name: "Structured Visual Infographic"
+        family: "D_creative_editorial"
+        palette_id: slate_emerald_corp
+        typography_id: humanist_sans
+        texture_id: scientific_dot_matrix
+        grid_system: "Multi-zone information design grid"
+        visual_rules:
+          - "Pairs visual process flows with quantitative callouts without clutter"
+        preferred_archetypes: ["methodology_pipeline", "hierarchical_tree", "kpi_dashboard_grid", "multi_variable_tradeoff"]
+        chart_guidelines: "Small multiples and clear color-coded comparison legends"
+        decoration_rules: "Editable vector connector nodes and dot-matrix corner accents"
+
+  E_academic_scientific:
+    label: "Academic & Scientific"
+    styles:
+      - id: scientific_research
+        name: "Scientific Research Defense"
+        family: "E_academic_scientific"
+        palette_id: marine_crimson_slate
+        typography_id: academic_serif_math
+        texture_id: scientific_dot_matrix
+        grid_system: "Rigorous Research Hierarchy Grid"
+        visual_rules:
+          - "Clear Methodology -> Validation -> Results -> Conclusions arc"
+          - "Explicit figure captions, equation numbering, and citation footers"
+        preferred_archetypes: ["cover_hero", "methodology_pipeline", "equation_and_derivation", "multi_chart_comparison", "key_findings_synthesis"]
+        chart_guidelines: "Experimental scatter/line markers vs numerical solid curves"
+        decoration_rules: "Crimson academic header rule and editable dot-matrix accent"
+      - id: academic_editorial
+        name: "Academic Thesis & Lecture"
+        family: "E_academic_scientific"
+        palette_id: nordic_warm_stone
+        typography_id: academic_serif_math
+        texture_id: editorial_serif_rules
+        grid_system: "Readable lecture hierarchy grid"
+        visual_rules:
+          - "High contrast serif titles with legible mathematical notation"
+        preferred_archetypes: ["cover_hero", "editorial_intro", "equation_and_derivation", "side_by_side_comparison", "actionable_recommendations"]
+        chart_guidelines: "Annotated conceptual diagrams and clean axis labels"
+        decoration_rules: "Double top rule and subtle theorem highlight box"
+      - id: research_conference
+        name: "International Conference Keynote"
+        family: "E_academic_scientific"
+        palette_id: monochrome_cobalt
+        typography_id: clean_san_serif
+        texture_id: swiss_asymmetric_bars
+        grid_system: "High-visibility auditorium grid"
+        visual_rules:
+          - "Minimum 16pt body text for conference projection legibility"
+          - "Max 35 words per slide; visual evidence leads"
+        preferred_archetypes: ["cover_hero", "large_chart_spotlight", "image_technical_annotation", "key_findings_synthesis", "closing_qna"]
+        chart_guidelines: "Thick lines (>= 2.5pt), large axis fonts, clear legends"
+        decoration_rules: "Minimal conference badge strip and strong left accent rule"
+      - id: data_driven_science
+        name: "Data-Driven Empirical Science"
+        family: "E_academic_scientific"
+        palette_id: engineering_blueprint_light
+        typography_id: technical_mono_sans
+        texture_id: blueprint_grid
+        grid_system: "Multi-panel quantitative grid"
+        visual_rules:
+          - "Side-by-side statistical tables and native charts with explicit error metrics"
+        preferred_archetypes: ["statistical_summary_callout", "multi_chart_comparison", "engineering_data_table", "comparison_matrix_table"]
+        chart_guidelines: "Comparative bar/line plots with variance/error annotations"
+        decoration_rules: "Fine coordinate ticks and structured data frame borders"

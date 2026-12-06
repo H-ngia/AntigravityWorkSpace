@@ -1,0 +1,5 @@
+pymupdf
+pdfplumber
+rapidocr-onnxruntime
+onnxruntime
+pillow

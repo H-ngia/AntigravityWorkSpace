@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>/hallucheck v2.0 Research Integrity Audit — {{AUDIT_ID}}</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --text: #1b2430;
+    --muted: #5a6778;
+    --border: #d9e1ec;
+    --critical: #b42318;
+    --high: #d92d20;
+    --medium: #b54708;
+    --low: #175cd3;
+    --ok: #067647;
+    --accent: #0f4c81;
+  }
+  body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; margin: 0; padding: 24px; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .container { max-width: 1280px; margin: 0 auto; }
+  .header { background: linear-gradient(135deg, #0b3954, #0f4c81); color: #fff; padding: 22px 28px; border-radius: 10px; margin-bottom: 20px; }
+  .header h1 { margin: 0 0 6px 0; font-size: 21px; }
+  .meta { font-size: 13px; opacity: 0.92; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px 22px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+  .card h2 { margin: 0 0 12px 0; font-size: 17px; color: var(--accent); border-bottom: 2px solid #edf2f7; padding-bottom: 6px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; margin-bottom: 12px; }
+  .kpi { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; }
+  .kpi .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .kpi .value { font-size: 20px; font-weight: 700; margin-top: 2px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #1e3a5f; color: #fff; font-weight: 600; }
+  tr:nth-child(even) { background: #fafcff; }
+  pre.tree { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 12px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; color: #fff; }
+  .badge-CRITICAL, .badge-FABRICATED, .badge-CONTRADICTED, .badge-FABRICATED_REFERENCE, .badge-DOI_MISMATCH { background: var(--critical); }
+  .badge-HIGH, .badge-UNSUPPORTED, .badge-MISREPRESENTED, .badge-DOI_NOT_FOUND, .badge-METADATA_MISMATCH { background: var(--high); }
+  .badge-MEDIUM, .badge-PARTIALLY_VERIFIED, .badge-PARTIAL_SUPPORT, .badge-CONTEXT_MISMATCH, .badge-VERIFIED_PARTIAL_MATCH { background: var(--medium); }
+  .badge-LOW, .badge-UNVERIFIABLE, .badge-INDIRECT_SUPPORT, .badge-INSUFFICIENT_METADATA { background: var(--low); }
+  .badge-VERIFIED, .badge-FULLY_SUPPORTED, .badge-DIRECT_SUPPORT, .badge-VERIFIED_MATCH, .badge-PASS { background: var(--ok); }
+  .disclaimer { background: #fffbeb; border-left: 4px solid #d97706; padding: 12px 16px; border-radius: 4px; font-size: 13px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>/hallucheck v2.0 — Research Integrity &amp; Evidence Verification Report ({{AUDIT_ID}})</h1>
+    <div class="meta">Timestamp: {{TIMESTAMP}} | Schema: v{{SCHEMA_VERSION}} | Mode: {{AUDIT_MODE}} | Final Status: <strong>{{FINAL_STATUS}}</strong></div>
+  </div>
+  {{BODY_SECTIONS}}
+</div>
+</body>
+</html>

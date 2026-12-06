@@ -1,0 +1,111 @@
+{
+  "file_name": "synthetic_propeller_doc.pdf",
+  "total_pages": 5,
+  "overall_types": [
+    "multi_column",
+    "scanned_image_only",
+    "text_clean"
+  ],
+  "is_mixed": true,
+  "has_scanned_pages": true,
+  "has_equations": false,
+  "has_tables": false,
+  "has_multi_column": true,
+  "total_text_chars": 1467,
+  "total_images": 1,
+  "total_drawings": 4,
+  "recommended_strategy": {
+    "primary_engine": "pymupdf_enhanced",
+    "secondary_engine": "pdfplumber",
+    "ocr_required": true,
+    "ocr_pages": [
+      5
+    ],
+    "deep_table_mode": false,
+    "math_preservation_mode": false,
+    "column_reading_order": true
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.0,
+      "height": 842.0,
+      "char_count": 357,
+      "block_count": 5,
+      "image_count": 0,
+      "drawing_count": 0,
+      "math_score": 0,
+      "detected_types": [
+        "text_clean"
+      ],
+      "multi_column": false,
+      "is_scanned": false,
+      "is_corrupted": false
+    },
+    {
+      "page": 2,
+      "width": 595.0,
+      "height": 842.0,
+      "char_count": 517,
+      "block_count": 15,
+      "image_count": 0,
+      "drawing_count": 0,
+      "math_score": 0,
+      "detected_types": [
+        "text_clean",
+        "multi_column"
+      ],
+      "multi_column": true,
+      "is_scanned": false,
+      "is_corrupted": false
+    },
+    {
+      "page": 3,
+      "width": 595.0,
+      "height": 842.0,
+      "char_count": 371,
+      "block_count": 9,
+      "image_count": 0,
+      "drawing_count": 3,
+      "math_score": 0,
+      "detected_types": [
+        "text_clean"
+      ],
+      "multi_column": false,
+      "is_scanned": false,
+      "is_corrupted": false
+    },
+    {
+      "page": 4,
+      "width": 595.0,
+      "height": 842.0,
+      "char_count": 222,
+      "block_count": 6,
+      "image_count": 0,
+      "drawing_count": 1,
+      "math_score": 0,
+      "detected_types": [
+        "text_clean"
+      ],
+      "multi_column": false,
+      "is_scanned": false,
+      "is_corrupted": false
+    },
+    {
+      "page": 5,
+      "width": 595.0,
+      "height": 842.0,
+      "char_count": 0,
+      "block_count": 0,
+      "image_count": 1,
+      "drawing_count": 0,
+      "math_score": 0,
+      "detected_types": [
+        "scanned_image_only"
+      ],
+      "multi_column": false,
+      "is_scanned": true,
+      "is_corrupted": false
+    }
+  ]
+}

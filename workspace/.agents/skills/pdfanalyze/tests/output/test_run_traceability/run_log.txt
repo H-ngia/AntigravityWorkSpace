@@ -1,0 +1,6 @@
+[2026-10-18 21:56:51] Initialized TraceabilityStore for synthetic_propeller_doc.pdf (SHA-256: e3f8c4379618...)
+[2026-10-18 21:56:51] Pipeline finalized in 0.01s. Manifest written to g:\My Drive\PROPCON2.5\.agents\skills\pdfanalyze\tests\output\test_run_traceability\manifest.json
+[2026-10-18 21:58:07] Initialized TraceabilityStore for synthetic_propeller_doc.pdf (SHA-256: 2bb5c5ed9ee2...)
+[2026-10-18 21:58:07] Pipeline finalized in 0.00s. Manifest written to g:\My Drive\PROPCON2.5\.agents\skills\pdfanalyze\tests\output\test_run_traceability\manifest.json
+[2026-10-18 21:59:33] Initialized TraceabilityStore for synthetic_propeller_doc.pdf (SHA-256: 6d484f3781bb...)
+[2026-10-18 21:59:33] Pipeline finalized in 0.00s. Manifest written to g:\My Drive\PROPCON2.5\.agents\skills\pdfanalyze\tests\output\test_run_traceability\manifest.json

@@ -1,0 +1,72 @@
+# HalluCheck v2.0.0 Default Audit Configuration
+version: "2.0.0"
+schema_version: "1.0.0"
+
+audit:
+  default_mode: "FULL"
+  supported_modes:
+    - "QUICK"
+    - "FULL"
+    - "DEEP"
+  legacy_aliases:
+    references: "QUICK"
+    citations: "FULL"
+    equations: "FULL"
+    prompt: "QUICK"
+
+mode_profiles:
+  QUICK:
+    run_reference_verification: true
+    run_claim_extraction: true
+    run_citation_context: false
+    run_evidence_retrieval: false
+    run_evidence_matrix: false
+    run_contradiction_detector: false
+    run_numerical_audit: true
+    run_equation_audit: true
+    run_cfd_13point_audit: false
+    persist_to_database: false
+    max_source_tiers: ["Tier A", "Tier B"]
+  FULL:
+    run_reference_verification: true
+    run_claim_extraction: true
+    run_citation_context: true
+    run_evidence_retrieval: true
+    run_evidence_matrix: true
+    run_contradiction_detector: true
+    run_numerical_audit: true
+    run_equation_audit: true
+    run_cfd_13point_audit: true
+    persist_to_database: true
+    max_source_tiers: ["Tier A", "Tier B", "Tier C"]
+  DEEP:
+    run_reference_verification: true
+    run_claim_extraction: true
+    run_citation_context: true
+    run_evidence_retrieval: true
+    run_evidence_matrix: true
+    run_contradiction_detector: true
+    run_numerical_audit: true
+    run_equation_audit: true
+    run_cfd_13point_audit: true
+    persist_to_database: true
+    cross_source_comparison: true
+    require_fulltext_disclosure: true
+    max_source_tiers: ["Tier A", "Tier B", "Tier C"]
+
+matching:
+  title_similarity_threshold: 0.65
+  partial_title_similarity_threshold: 0.50
+  search_title_similarity_threshold: 0.72
+  year_tolerance: 1
+  min_author_surname_len: 2
+
+numerical:
+  relative_tolerance: 0.02
+  absolute_tolerance: 0.005
+  spurious_precision_min_decimals: 4
+
+database:
+  sqlite_filename: "audit_store.sqlite"
+  jsonl_filename: "audit_records.jsonl"
+  preserve_history: true

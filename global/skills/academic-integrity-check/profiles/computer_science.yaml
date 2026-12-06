@@ -1,0 +1,31 @@
+name: computer_science
+display_name: Computer Science & AI
+description: Profile for algorithms, systems, ML/AI, and software engineering papers.
+formula_handling: exclude_standard_complexity_and_loss_functions
+citation_conventions:
+  - ACM
+  - IEEE
+  - NeurIPS
+common_legitimate_overlaps:
+  - standard dataset and benchmark descriptions
+  - cross-entropy, softmax, attention equations
+  - Big-O complexity notation
+domain_sources:
+  - Crossref
+  - OpenAlex
+  - Semantic Scholar
+  - arXiv
+document_types:
+  - conference_paper
+  - journal_article
+  - preprint
+recommended_matching_methods:
+  - exact_match
+  - winnowing
+  - fuzzy_match
+  - semantic_match
+common_terminology:
+  - transformer
+  - backpropagation
+  - ablation study
+  - baseline

@@ -1,0 +1,44 @@
+name: engineering
+display_name: Engineering & Applied Mechanics
+description: Profile for mechanical, marine, aerospace, civil, electrical, and CFD/CAD/FEA manuscripts.
+formula_handling: exclude_standard_equations_and_units
+citation_conventions:
+  - IEEE
+  - ASME
+  - ISO 690
+common_legitimate_overlaps:
+  - BEMT governing equations
+  - Reynolds number and nondimensional coefficients (KT, KQ, J, eta0)
+  - Navier-Stokes and RANS turbulence closures
+  - standard CFD meshing and boundary condition descriptions
+  - CAD NURBS lofting and STEP/IGES export terminology
+domain_sources:
+  - Crossref
+  - OpenAlex
+  - Semantic Scholar
+  - arXiv
+document_types:
+  - journal_article
+  - conference_paper
+  - technical_report
+  - thesis
+recommended_matching_methods:
+  - exact_match
+  - winnowing
+  - fuzzy_match
+  - semantic_match
+common_terminology:
+  - Reynolds number
+  - Blade Element Momentum Theory
+  - BEMT
+  - thrust coefficient
+  - torque coefficient
+  - advance ratio
+  - RANS
+  - CFD
+  - CAD
+  - FEA
+  - finite volume method
+  - boundary layer
+  - cavitation number
+  - y+

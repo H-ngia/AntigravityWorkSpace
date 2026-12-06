@@ -1,0 +1,31 @@
+name: biomedical
+display_name: Biomedical & Life Sciences
+description: Profile for medicine, biology, clinical trials, and bioinformatics.
+formula_handling: exclude_standard_biostatistics
+citation_conventions:
+  - Vancouver
+  - AMA
+  - NLM
+common_legitimate_overlaps:
+  - CONSORT / PRISMA checklist phrasing
+  - standard PCR, ELISA, and clinical assay protocols
+  - ethics committee approval boilerplate
+domain_sources:
+  - PubMed
+  - Europe PMC
+  - Crossref
+  - OpenAlex
+document_types:
+  - clinical_trial
+  - systematic_review
+  - journal_article
+recommended_matching_methods:
+  - exact_match
+  - ngram
+  - fuzzy_match
+  - semantic_match
+common_terminology:
+  - confidence interval
+  - hazard ratio
+  - Kaplan-Meier
+  - informed consent

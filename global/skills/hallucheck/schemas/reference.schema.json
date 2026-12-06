@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://propcon.local/schemas/hallucheck/reference.schema.json",
+  "title": "HalluCheck Reference Verification Schema",
+  "description": "Schema for multi-source verified bibliographic reference records.",
+  "type": "object",
+  "required": [
+    "ref_id",
+    "reference_id",
+    "raw_text",
+    "claimed_metadata",
+    "resolved_doi",
+    "verified_metadata",
+    "source_records",
+    "metadata_discrepancies",
+    "reference_status",
+    "confidence",
+    "evidence_urls"
+  ],
+  "properties": {
+    "ref_id": { "type": "string", "pattern": "^REF-[0-9]{3,}$" },
+    "reference_id": { "type": "string", "pattern": "^REF-[0-9]{3,}$" },
+    "raw_text": { "type": "string" },
+    "claimed_metadata": { "type": "object" },
+    "resolved_doi": { "type": ["string", "null"] },
+    "verified_metadata": { "type": "object" },
+    "source_records": { "type": "array", "items": { "type": "object" } },
+    "metadata_discrepancies": { "type": "array", "items": { "type": "string" } },
+    "reference_status": {
+      "type": "string",
+      "enum": [
+        "VERIFIED_MATCH",
+        "VERIFIED_PARTIAL_MATCH",
+        "METADATA_MISMATCH",
+        "DOI_MISMATCH",
+        "DOI_NOT_FOUND",
+        "REFERENCE_NOT_FOUND",
+        "DUPLICATE_REFERENCE",
+        "INSUFFICIENT_METADATA",
+        "UNVERIFIABLE",
+        "FABRICATED_REFERENCE"
+      ]
+    },
+    "confidence": { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW"] },
+    "evidence_urls": { "type": "array", "items": { "type": "string" } },
+    "existence_verification": { "type": "object" },
+    "is_cited_in_text": { "type": "boolean" },
+    "is_duplicate": { "type": "boolean" }
+  }
+}

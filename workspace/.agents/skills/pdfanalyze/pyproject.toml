@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdfanalyze"
+version = "1.0.0"
+description = "Document Intelligence Pipeline for Antigravity & Gravity"
+authors = [
+    { name = "Antigravity Tooling Team" }
+]
+readme = "SKILL.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pymupdf",
+    "pdfplumber",
+    "rapidocr-onnxruntime",
+    "onnxruntime",
+    "pillow"
+]
+
+[project.scripts]
+pdfanalyze = "pdfanalyze.cli:main"

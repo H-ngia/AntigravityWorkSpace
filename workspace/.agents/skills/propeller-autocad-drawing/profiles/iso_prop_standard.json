@@ -1,0 +1,99 @@
+{
+  "profile_name": "ISO_PROP_STANDARD",
+  "description": "International Standard Marine Propeller Drawing Profile conforming to ISO 484-1/2 and ISO 128",
+  "standard": "ISO 484-1 / ISO 484-2 / ISO 128",
+  "units": "millimeters",
+  "insunits_code": 4,
+  "sheet": {
+    "size": "A1",
+    "width_mm": 841.0,
+    "height_mm": 594.0,
+    "orientation": "landscape",
+    "margins": {
+      "left_mm": 20.0,
+      "top_mm": 10.0,
+      "right_mm": 10.0,
+      "bottom_mm": 10.0
+    },
+    "border_lineweight_mm": 0.70
+  },
+  "scale": {
+    "primary_views": "1:5",
+    "pitch_diagram": "1:20",
+    "blade_sections": "1:2.5"
+  },
+  "projection": {
+    "method": "first_angle",
+    "views_required": [
+      {
+        "name": "projected_blade_view",
+        "description": "Transverse projected outline looking forward",
+        "position": "center_left"
+      },
+      {
+        "name": "axial_section_view",
+        "description": "Axial half-section through hub and blade centerline",
+        "position": "center"
+      },
+      {
+        "name": "expanded_blade_outline",
+        "description": "Developed blade outline with section chords",
+        "position": "center_right"
+      }
+    ]
+  },
+  "layers": [
+    {"name": "0", "color": 7, "lineweight": 25, "reserved": true},
+    {"name": "VISIBLE", "color": 7, "linetype": "CONTINUOUS", "lineweight": 50},
+    {"name": "HIDDEN", "color": 8, "linetype": "DASHED", "lineweight": 25},
+    {"name": "CENTER", "color": 1, "linetype": "CENTER", "lineweight": 18},
+    {"name": "DIMENSIONS", "color": 3, "linetype": "CONTINUOUS", "lineweight": 18},
+    {"name": "ANNOTATIONS", "color": 7, "linetype": "CONTINUOUS", "lineweight": 25},
+    {"name": "HATCH", "color": 9, "linetype": "CONTINUOUS", "lineweight": 13},
+    {"name": "TITLEBLOCK", "color": 7, "linetype": "CONTINUOUS", "lineweight": 70}
+  ],
+  "typography": {
+    "font": "ISOCP",
+    "text_height_title": 7.0,
+    "text_height_headers": 5.0,
+    "text_height_dimensions": 3.5,
+    "text_height_notes": 3.5,
+    "text_height_table_cells": 2.5
+  },
+  "dimension_style": {
+    "name": "ISO-25",
+    "arrow_size": 3.5,
+    "text_height": 3.5,
+    "extension_line_offset": 1.0,
+    "extension_line_extension": 1.5,
+    "decimal_places": 1,
+    "unit_format": "decimal"
+  },
+  "title_block": {
+    "type": "iso_7200",
+    "width_mm": 180.0,
+    "height_mm": 65.0,
+    "position": "bottom_right"
+  },
+  "required_tables": [
+    {
+      "id": "propeller_data_table",
+      "title": "PROPELLER DESIGN DATA",
+      "position": "top_right",
+      "parameters": ["Diameter_D", "Pitch_Ratio_P_D", "Expanded_Area_Ratio_EAR", "Blade_Count_Z", "Direction_Of_Rotation", "Hub_Taper", "Material_Grade"]
+    },
+    {
+      "id": "blade_geometry_table",
+      "title": "BLADE SECTION DATA (ISO 484)",
+      "position": "mid_right",
+      "stations": [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 1.0]
+    }
+  ],
+  "standard_technical_notes": [
+    "1. Manufacturing tolerances strictly comply with ISO 484-1/2 Class I.",
+    "2. Static and dynamic balancing according to ISO 1940-1 Grade G 2.5.",
+    "3. Hub bore taper 1:10 checked with master gauge (bearing contact >= 80%).",
+    "4. Surface roughness: Blade working face Ra <= 1.6 um; Hub bore Ra <= 0.8 um.",
+    "5. Material: Copper alloy Cu3 (Nickel-Aluminium Bronze)."
+  ]
+}

@@ -1,0 +1,65 @@
+# HalluCheck v2.0.0 Configurable Verification Source Registry
+version: "2.0.0"
+
+tiers:
+  Tier A:
+    description: "Primary bibliographic & authoritative DOI resolution sources"
+    sources:
+      - id: "doi_handle"
+        name: "DOI Handle System"
+        endpoint: "https://doi.org/api/handles/{doi}"
+        timeout_sec: 8
+        enabled: true
+        required_for: ["doi_resolution"]
+      - id: "crossref"
+        name: "Crossref Works REST API"
+        endpoint: "https://api.crossref.org/works/{doi}"
+        search_endpoint: "https://api.crossref.org/works?query.bibliographic={query}&rows=3"
+        timeout_sec: 8
+        enabled: true
+        polite_email: "propcon-audit@local"
+      - id: "publisher_landing"
+        name: "Publisher Official Landing Page"
+        method: "HEAD"
+        timeout_sec: 8
+        enabled: true
+      - id: "journal_metadata"
+        name: "Official Journal / Venue Metadata Registry"
+        enabled: true
+        derived_from: ["crossref"]
+
+  Tier B:
+    description: "Scholarly metadata enrichment & abstract retrieval databases"
+    sources:
+      - id: "openalex"
+        name: "OpenAlex Works API"
+        endpoint: "https://api.openalex.org/works/https://doi.org/{doi}"
+        search_endpoint: "https://api.openalex.org/works?search={query}&per-page=3"
+        timeout_sec: 8
+        enabled: true
+      - id: "semantic_scholar"
+        name: "Semantic Scholar Graph API"
+        endpoint: "https://api.semanticscholar.org/graph/v1/paper/DOI:{doi}"
+        search_endpoint: "https://api.semanticscholar.org/graph/v1/paper/search?query={query}&limit=3"
+        timeout_sec: 8
+        enabled: true
+      - id: "pubmed"
+        name: "NCBI PubMed E-utilities"
+        search_endpoint: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+        summary_endpoint: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+        timeout_sec: 8
+        enabled: true
+
+  Tier C:
+    description: "Full-text & open-access content verification sources"
+    sources:
+      - id: "local_corpus"
+        name: "Local Author / Evidence Corpus (PDF, DOCX, MD, TXT)"
+        enabled: true
+      - id: "oa_fulltext_links"
+        name: "Open-Access Full-Text URLs (OpenAlex primary_location / Unpaywall metadata)"
+        enabled: true
+      - id: "open_abstract"
+        name: "Verified Open Abstracts (Crossref / OpenAlex / Semantic Scholar)"
+        evidence_level: "abstract_only"
+        enabled: true
